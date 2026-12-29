@@ -1,0 +1,23 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+
+# Credenciales y configuraciones sensibles
+.env
+.env.*
+.oci/
+*.pem
+*.key
+
+# Resultados de consultas OCI
+costos_oci.json
+
+# Configuración local del editor
+.vscode/
+
+# Archivos de logs
+*.log
